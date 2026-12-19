@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "ascend-medtech-agent-skills",
+  "displayName": "Ascend Medtech Procurement Skills",
+  "version": "1.0.0",
+  "description": "Official AI agent skills and MCP config for Shanghai Ascend Medtech hospital & veterinary equipment BOQ lookup, FOB China pricing, and CE/MDR QC checks.",
+  "author": {
+    "name": "Shanghai Ascend Medtech Co., Ltd.",
+    "url": "https://ascendidmed.com"
+  },
+  "homepage": "https://ascendidmed.com/docs/",
+  "repository": "https://github.com/gavin8800/ascend-medtech-agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "medical-equipment",
+    "hospital-procurement",
+    "boq",
+    "operating-room",
+    "veterinary-equipment",
+    "mcp",
+    "agent-skills"
+  ]
+}
