@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "ascend-medtech-catalog": {
+      "url": "https://ascendidmed.com/mcp"
+    },
+    "ascend-medtech-docs": {
+      "url": "https://ascendidmed.com/mcp/docs"
+    }
+  }
+}
